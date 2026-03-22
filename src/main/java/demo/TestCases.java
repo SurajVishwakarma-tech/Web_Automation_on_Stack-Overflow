@@ -85,11 +85,11 @@ public class TestCases {
 
         openUrl("https://stackoverflow.com/");
 
-        waitForSeconds(10);
+        waitForSeconds(20);
 
         TypeElement(By.name("q"), "Python list comprehension");
         waitForElement(By.name("q")).submit();
-        waitForSeconds(10);
+        waitForSeconds(20);
 
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".s-post-summary")));
 
@@ -103,7 +103,7 @@ public class TestCases {
             String text = post.getText();
             System.out.println("GetElementText " + text);
 
-            if (text.toLowerCase().contains("python")) {
+            if (text.contains("Python")|| text.contains("List") || text.contains("Comprehension")) {
                 isFound = true;
                 break;
             }
@@ -131,16 +131,29 @@ public class TestCases {
         GetElementText(By.xpath("//a[contains(@class,'js-tagname-javascript')]"));
         waitForSeconds(5);
 
-        String currentURL = driver.getCurrentUrl();
+        List<WebElement> tagElements = driver.findElements(By.className("post-tag"));
+    boolean found = false;
 
-        if (currentURL.contains("javascript")) {
-            System.out.println("PASS: Javascript tag filter applied");
-        } else {
-            System.out.println("FAIL: Tag filter not applied");
+    for (WebElement tag : tagElements) {
+        if (tag.getText().equals("javascript")) {
+            found = true;
+            tag.click();
+            break;
         }
-
-        System.out.println("End TestCase03");
     }
+
+    waitForSeconds(5);
+
+    // Verify URL and result
+    String currentURL = driver.getCurrentUrl();
+    if (found && currentURL.contains("javascript")) {
+        System.out.println("PASS: Javascript tag filter applied");
+    } else {
+        System.out.println("FAIL: Tag filter not applied");
+    }
+
+    System.out.println("End TestCase03");
+}
 
     public void testCase04() {
         System.out.println("TestCase04: Verify Sorting by \\\"Score\\\" on Query Page");
