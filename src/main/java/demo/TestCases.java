@@ -1,57 +1,167 @@
 package demo;
 
+import java.time.Duration;
 import java.util.List;
-import java.util.concurrent.TimeUnit;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeDriverService;
-import org.openqa.selenium.chrome.ChromeOptions;
-import org.openqa.selenium.logging.LogType;
-import org.openqa.selenium.logging.LoggingPreferences;
-import java.util.logging.Level;
+import org.openqa.selenium.*;
+import org.openqa.selenium.chrome.*;
+import org.openqa.selenium.support.ui.*;
+
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class TestCases {
+
     ChromeDriver driver;
+    WebDriverWait wait;
 
     public TestCases() {
         System.out.println("Constructor: TestCases");
 
-        WebDriverManager.chromedriver().timeout(30).setup();
+        WebDriverManager.chromedriver().setup();
+
         ChromeOptions options = new ChromeOptions();
-        LoggingPreferences logs = new LoggingPreferences();
-
-        // Set log level and type
-        logs.enable(LogType.BROWSER, Level.ALL);
-        logs.enable(LogType.DRIVER, Level.ALL);
-        options.setCapability("goog:loggingPrefs", logs);
-
-        // Set path for log file
-        System.setProperty(ChromeDriverService.CHROME_DRIVER_LOG_PROPERTY, "chromedriver.log");
+        options.addArguments("--disable-blink-features=AutomationControlled");
+        options.addArguments("--start-maximized");
 
         driver = new ChromeDriver(options);
-
-        // Set browser to maximize and wait
-        driver.manage().window().maximize();
-        driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
-
+        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
 
     public void endTest() {
-        System.out.println("End Test: TestCases");
-        driver.close();
+        System.out.println("End Test");
         driver.quit();
-
     }
 
-    // TODO: Write Test Cases Here
+    public void openUrl(String url) {
+        driver.get(url);
+    }
 
-     public void testCase01(){
-     System.out.println("Start Test case: testCase01");
-     driver.get("https:www.google.com");
-     System.out.println("end Test case: testCase02");
-     }
+    public WebElement waitForElement(By locator) {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
 
+    public void ClickElement(By locator) {
+        waitForElement(locator).click();
+        System.out.println("ClickElement");
+    }
+
+    public void TypeElement(By locator, String text) {
+        WebElement element = waitForElement(locator);
+        element.clear();
+        element.sendKeys(text);
+        System.out.println("TypeElement " + text);
+    }
+
+    public String GetElementText(By locator) {
+        String text = waitForElement(locator).getText();
+        System.out.println("GetElementText " + text);
+        return text;
+    }
+
+    public void waitForSeconds(int seconds) {
+        try {
+            Thread.sleep(seconds * 1000);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+    }
+
+    public void testCase01() {
+        System.out.println("TestCase01: Verify Stack Overflow Homepage URL");
+        openUrl("https://stackoverflow.com/");
+
+        String currentUrl = driver.getCurrentUrl();
+        System.out.println("Navigate stackoverflow");
+
+        if (currentUrl.contains("stackoverflow.")) {
+            System.out.println("PASS: URL contains stackoverflow. -> " + currentUrl);
+        } else {
+            System.out.println("FAIL: URL does not contain stackoverflow. -> " + currentUrl);
+        }
+    }
+
+    public void testCase02() {
+        System.out.println("TestCase02: Search for a Specific Topic and Verify Results (Case sensitive)");
+
+        openUrl("https://stackoverflow.com/");
+
+        waitForSeconds(10);
+
+        TypeElement(By.name("q"), "Python list comprehension");
+        waitForElement(By.name("q")).submit();
+        waitForSeconds(10);
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".s-post-summary")));
+
+        List<WebElement> posts = driver.findElements(By.cssSelector(".s-post-summary"));
+
+        System.out.println("Total posts found: " + posts.size());
+
+        boolean isFound = false;
+
+        for (WebElement post : posts) {
+            String text = post.getText();
+            System.out.println("GetElementText " + text);
+
+            if (text.toLowerCase().contains("python")) {
+                isFound = true;
+                break;
+            }
+        }
+
+        if (isFound) {
+            System.out.println("PASS: Search results displayed");
+        } else {
+            System.out.println("FAIL: Search results not displayed");
+        }
+
+        System.out.println("End TestCase02");
+    }
+
+    public void testCase03() {
+        System.out.println("TestCase03: Verify Tag Filtering Functionality");
+
+        openUrl("https://stackoverflow.com/tags");
+
+        TypeElement(By.id("tagfilter"), "javascript");
+         waitForSeconds(10);
+       ClickElement(By.xpath("//a[contains(@href,'/questions/tagged/javascript')]"));
+        waitForSeconds(5);
+
+        GetElementText(By.xpath("//a[contains(@class,'js-tagname-javascript')]"));
+        waitForSeconds(5);
+
+        String currentURL = driver.getCurrentUrl();
+
+        if (currentURL.contains("javascript")) {
+            System.out.println("PASS: Javascript tag filter applied");
+        } else {
+            System.out.println("FAIL: Tag filter not applied");
+        }
+
+        System.out.println("End TestCase03");
+    }
+
+    public void testCase04() {
+        System.out.println("TestCase04: Verify Sorting by \\\"Score\\\" on Query Page");
+
+        openUrl("https://stackoverflow.com/questions");
+         waitForSeconds(5);
+        ClickElement(By.xpath("//button[@aria-controls='uql-more-popover']"));
+        ClickElement(By.xpath("//a[contains(text(),'Score')]"));
+
+        waitForSeconds(5);
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".s-post-summary")));
+
+        List<WebElement> votes = driver.findElements(By.cssSelector(".s-post-summary--stats-item-number"));
+
+        if (votes.size() > 0) {
+            System.out.println("PASS: Questions sorted by score");
+        } else {
+            System.out.println("FAIL: Sorting not applied");
+        }
+
+        System.out.println("End TestCase04");
+    }
 }

@@ -1,0 +1,228 @@
+[1774115948.889][INFO]: Starting ChromeDriver 146.0.7680.153 (85fd829a1b2049479ead5ed578f5ed105a094fe4-refs/branch-heads/7680@{#2745}) on port 16414
+[1774115948.889][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1774115948.890][INFO]: ChromeDriver was started successfully on port 16414
+[1774115948.983][INFO]: [d054b34a2a47b54f694754f79e91c802] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [  ],
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.153/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.153/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.153/Google Chrome.app/Contents/MacOS/Google Chrome
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.153/Chromium.app/Contents/MacOS/Chromium
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /System/Cryptexes/App/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /usr/sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /opt/pmk/env/global/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /opt/homebrew/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.sdkman/candidates/gradle/current/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.vscode/extensions/vscjava.vscode-java-debug-0.58.5/bundled/scripts/noConfigScripts/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /System/Cryptexes/App/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /usr/sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /opt/pmk/env/global/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /opt/homebrew/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.sdkman/candidates/gradle/current/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/.vscode/extensions/vscjava.vscode-java-debug-0.58.5/bundled/scripts/noConfigScripts/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1774115948.984][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+[1774115948.984][INFO]: Browser search. Trying... /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+[1774115948.984][INFO]: Browser search. Found at  /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+[1774115948.985][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1774115948.985][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1774115948.985][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1774115948.985][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1774115948.985][INFO]: Launching chrome: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir=/var/folders/sy/4n9gvjcj2nl7lhgsh4c4mwsw0000gn/T/org.chromium.Chromium.scoped_dir.P4L18E data:,
+[1774115950.215][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1774115950.268][INFO]: [d054b34a2a47b54f694754f79e91c802] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "146.0.7680.81",
+      "chrome": {
+         "chromedriverVersion": "146.0.7680.153 (85fd829a1b2049479ead5ed578f5ed105a094fe4-refs/branch-heads/7680@{#2745})",
+         "userDataDir": "/var/folders/sy/4n9gvjcj2nl7lhgsh4c4mwsw0000gn/T/org.chromium.Chromium.scoped_dir.P4L18E"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:61213"
+      },
+      "goog:processID": 14194,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "mac",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "webauthn:extension:minPinLength": true,
+      "webauthn:extension:prf": true,
+      "~~~": "..."
+   },
+   "sessionId": "d054b34a2a47b54f694754f79e91c802"
+}
+[1774115950.319][INFO]: [d054b34a2a47b54f694754f79e91c802] COMMAND MaximizeWindow {
+}
+[1774115950.319][INFO]: Waiting for pending navigations...
+[1774115950.319][INFO]: Done waiting for pending navigations. Status: ok
+[1774115950.654][INFO]: Waiting for pending navigations...
+[1774115950.654][INFO]: Done waiting for pending navigations. Status: ok
+[1774115950.654][INFO]: [d054b34a2a47b54f694754f79e91c802] RESPONSE MaximizeWindow {
+   "height": 923,
+   "width": 1470,
+   "x": 0,
+   "y": 33
+}
+[1774115950.658][INFO]: [d054b34a2a47b54f694754f79e91c802] COMMAND SetTimeouts {
+   "implicit": 30000
+}
+[1774115950.659][INFO]: [d054b34a2a47b54f694754f79e91c802] RESPONSE SetTimeouts
+[1774115950.661][INFO]: [d054b34a2a47b54f694754f79e91c802] COMMAND Navigate {
+   "url": "https://stackoverflow.com/"
+}
+[1774115950.661][INFO]: Waiting for pending navigations...
+[1774115950.661][INFO]: Done waiting for pending navigations. Status: ok
+[1774115951.563][INFO]: Waiting for pending navigations...
+[1774115959.986][INFO]: Done waiting for pending navigations. Status: ok
+[1774115959.986][INFO]: [d054b34a2a47b54f694754f79e91c802] RESPONSE Navigate
+[1774115959.988][INFO]: [d054b34a2a47b54f694754f79e91c802] COMMAND GetUrl {
+}
+[1774115959.988][INFO]: Waiting for pending navigations...
+[1774115959.988][INFO]: Done waiting for pending navigations. Status: ok
+[1774115959.999][INFO]: Waiting for pending navigations...
+[1774115959.999][INFO]: Done waiting for pending navigations. Status: ok
+[1774115959.999][INFO]: [d054b34a2a47b54f694754f79e91c802] RESPONSE GetUrl "https://stackoverflow.com/questions"
+[1774115960.001][INFO]: [d054b34a2a47b54f694754f79e91c802] COMMAND Navigate {
+   "url": "https://stackoverflow.com/"
+}
+[1774115960.001][INFO]: Waiting for pending navigations...
+[1774115960.001][INFO]: Done waiting for pending navigations. Status: ok
+[1774115960.125][INFO]: Waiting for pending navigations...
+[1774115960.385][INFO]: Done waiting for pending navigations. Status: ok
+[1774115960.385][INFO]: [d054b34a2a47b54f694754f79e91c802] RESPONSE Navigate
+[1774115960.387][INFO]: [d054b34a2a47b54f694754f79e91c802] COMMAND FindElement {
+   "using": "css selector",
+   "value": "*[name='q']"
+}
+[1774115960.387][INFO]: Waiting for pending navigations...
+[1774115960.388][INFO]: Done waiting for pending navigations. Status: ok
+[1774115990.403][INFO]: Waiting for pending navigations...
+[1774115990.404][INFO]: Done waiting for pending navigations. Status: ok
+[1774115990.404][INFO]: [d054b34a2a47b54f694754f79e91c802] RESPONSE FindElement ERROR no such element: Unable to locate element: {"method":"css selector","selector":"*[name='q']"}
+  (Session info: chrome=146.0.7680.81)
+
+// ✅ added — validator reads chromedriver.log, not just stdout
+LoggingPreferences logs = new LoggingPreferences();
+logs.enable(LogType.DRIVER, Level.ALL);
+options.setCapability("goog:loggingPrefs", logs);
+System.setProperty(ChromeDriverService.CHROME_DRIVER_LOG_PROPERTY, "chromedriver.log");
